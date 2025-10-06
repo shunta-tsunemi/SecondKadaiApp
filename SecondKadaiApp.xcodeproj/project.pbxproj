@@ -16,6 +16,7 @@
 		756699A82E92B3D300FAD4AC /* SecondKadaiAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 756699A72E92B3D300FAD4AC /* SecondKadaiAppTests.swift */; };
 		756699B22E92B3D300FAD4AC /* SecondKadaiAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 756699B12E92B3D300FAD4AC /* SecondKadaiAppUITests.swift */; };
 		756699B42E92B3D300FAD4AC /* SecondKadaiAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 756699B32E92B3D300FAD4AC /* SecondKadaiAppUITestsLaunchTests.swift */; };
+		756699C12E92C2D800FAD4AC /* ResultViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 756699C02E92C2D800FAD4AC /* ResultViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -49,6 +50,7 @@
 		756699AD2E92B3D300FAD4AC /* SecondKadaiAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SecondKadaiAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		756699B12E92B3D300FAD4AC /* SecondKadaiAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondKadaiAppUITests.swift; sourceTree = "<group>"; };
 		756699B32E92B3D300FAD4AC /* SecondKadaiAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondKadaiAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		756699C02E92C2D800FAD4AC /* ResultViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -103,6 +105,7 @@
 				756699922E92B3D000FAD4AC /* SceneDelegate.swift */,
 				756699942E92B3D000FAD4AC /* ViewController.swift */,
 				756699962E92B3D000FAD4AC /* Main.storyboard */,
+				756699C02E92C2D800FAD4AC /* ResultViewController.swift */,
 				756699992E92B3D200FAD4AC /* Assets.xcassets */,
 				7566999B2E92B3D200FAD4AC /* LaunchScreen.storyboard */,
 				7566999E2E92B3D200FAD4AC /* Info.plist */,
@@ -261,6 +264,7 @@
 				756699952E92B3D000FAD4AC /* ViewController.swift in Sources */,
 				756699912E92B3D000FAD4AC /* AppDelegate.swift in Sources */,
 				756699932E92B3D000FAD4AC /* SceneDelegate.swift in Sources */,
+				756699C12E92C2D800FAD4AC /* ResultViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
