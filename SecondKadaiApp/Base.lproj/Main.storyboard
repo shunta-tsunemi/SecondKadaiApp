@@ -16,8 +16,8 @@
                         <rect key="frame" x="0.0" y="0.0" width="375" height="812"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" axis="vertical" alignment="center" spacing="48" translatesAutoresizingMaskIntoConstraints="NO" id="Zod-oJ-E8p">
-                                <rect key="frame" x="74.333333333333314" y="159" width="226.66666666666669" height="190.66666666666663"/>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="48" translatesAutoresizingMaskIntoConstraints="NO" id="Zod-oJ-E8p">
+                                <rect key="frame" x="74.333333333333329" y="310.66666666666669" width="226.66666666666669" height="190.66666666666669"/>
                                 <subviews>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="名前を入力してください" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Zvh-u8-yVI">
                                         <rect key="frame" x="0.0" y="0.0" width="226.66666666666666" height="26.333333333333332"/>
@@ -26,12 +26,12 @@
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="jQ0-yL-xfe">
-                                        <rect key="frame" x="97.333333333333329" y="74.333333333333329" width="31.999999999999986" height="34"/>
+                                        <rect key="frame" x="97.333333333333329" y="74.333333333333314" width="31.999999999999986" height="34"/>
                                         <fontDescription key="fontDescription" type="system" pointSize="14"/>
                                         <textInputTraits key="textInputTraits"/>
                                     </textField>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="DKZ-o1-pbQ">
-                                        <rect key="frame" x="85.333333333333329" y="156.33333333333334" width="55.999999999999986" height="34.333333333333343"/>
+                                        <rect key="frame" x="85.333333333333329" y="156.33333333333331" width="55.999999999999986" height="34.333333333333343"/>
                                         <state key="normal" title="Button"/>
                                         <buttonConfiguration key="configuration" style="plain" title="決定"/>
                                         <connections>
@@ -46,6 +46,7 @@
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
                             <constraint firstItem="Zod-oJ-E8p" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="APY-oo-wDd"/>
+                            <constraint firstItem="Zod-oJ-E8p" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="gCn-M3-t9P"/>
                         </constraints>
                     </view>
                     <connections>
@@ -64,8 +65,8 @@
                         <rect key="frame" x="0.0" y="0.0" width="375" height="802"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" axis="vertical" alignment="center" spacing="89" translatesAutoresizingMaskIntoConstraints="NO" id="Yaa-1A-OFA">
-                                <rect key="frame" x="115.66666666666669" y="100" width="144" height="143.66666666666666"/>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="89" translatesAutoresizingMaskIntoConstraints="NO" id="Yaa-1A-OFA">
+                                <rect key="frame" x="115.66666666666669" y="329.33333333333331" width="144" height="143.66666666666669"/>
                                 <subviews>
                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="こんんにちは、さん" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0ZW-oE-CWS">
                                         <rect key="frame" x="0.0" y="0.0" width="144" height="20.333333333333332"/>
@@ -74,7 +75,7 @@
                                         <nil key="highlightedColor"/>
                                     </label>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="SKA-kc-KqP">
-                                        <rect key="frame" x="43.999999999999986" y="109.33333333333333" width="56" height="34.333333333333329"/>
+                                        <rect key="frame" x="43.999999999999986" y="109.33333333333337" width="56" height="34.333333333333343"/>
                                         <state key="normal" title="Button"/>
                                         <buttonConfiguration key="configuration" style="plain" title="戻る"/>
                                         <connections>
@@ -87,6 +88,7 @@
                         <viewLayoutGuide key="safeArea" id="ylx-Ub-zCN"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
+                            <constraint firstItem="Yaa-1A-OFA" firstAttribute="centerY" secondItem="AVt-MI-5fr" secondAttribute="centerY" id="7g2-VK-wR1"/>
                             <constraint firstItem="Yaa-1A-OFA" firstAttribute="centerX" secondItem="AVt-MI-5fr" secondAttribute="centerX" id="w9k-ee-B62"/>
                         </constraints>
                     </view>
